@@ -1,5 +1,3 @@
-# **USE CASE / 유저 시나리오**
-
 ## **1. GUEST**
 ### **USE CASE 1 - GUEST 회원가입**
 1. 로그인 화면에서 GUEST로 가입을 선택한다.
