@@ -31,7 +31,8 @@
 
 
 ### 클래스 후기 등록
-![클래스 후기 등록](https://user-images.githubusercontent.com/57613635/168811453-3733d053-5951-4fa0-8705-ed5077979c9f.png)
+![클래스 후기 등록](https://user-images.githubusercontent.com/57613635/168812216-5d0980ae-8b97-4e61-8bd2-0c1a780c8195.png)
+
 
 ### 피드 좋아요 등록, 취소
 ![피드 좋아요, 취소](https://user-images.githubusercontent.com/57613635/168811491-8a45d762-c2f5-4f73-b917-433c29e24e39.png)
@@ -39,14 +40,11 @@
 ### 피드 댓글 등록
 ![피드 댓글 등록](https://user-images.githubusercontent.com/57613635/168811526-a3d8392e-20a2-47a3-95c8-63514c9059fc.png)
 
-
 ### 피드 댓글 수정
-![피드 댓글 수정](https://user-images.githubusercontent.com/57613635/168811551-cdf7c6c7-6215-4f10-80cc-0f3cc8d2bc8a.png)
-
+![피드 댓글 수정](https://user-images.githubusercontent.com/57613635/168812251-68b2b7cb-1465-4bf3-8aa8-4d41ba8519ae.png)
 
 ### 피드 댓글 삭제
-![피드 댓글 삭제](https://user-images.githubusercontent.com/57613635/168811569-3e6331aa-0833-4278-8b53-0180cf437bd9.png)
-
+![피드 댓글 삭제](https://user-images.githubusercontent.com/57613635/168812273-ef7da46f-c90b-4160-a998-06d82f82d6cc.png)
 
 ## 2. HOST
 
